@@ -1,6 +1,6 @@
 const bttn = document.getElementById("btn");
 
 
-bttn.addEventListener("click", function (e)
+bttn.addEventListener("click", function ()
 
-{ this.innerHTML (<p>dont click this button</p>)});
+{ this.innerHTML= "dont click this button" });
