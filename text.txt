@@ -1,6 +1,1 @@
-<<<<<<< HEAD
-testtt
-=======
-testtttttt
-nsdsj
->>>>>>> practice-undo
+resolved te
